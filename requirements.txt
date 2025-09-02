@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+yt-dlp
+moviepy
+openai-whisper
+nltk
+Pillow
+numpy
+requests
+python-dotenv
+pydantic
+aiofiles 
